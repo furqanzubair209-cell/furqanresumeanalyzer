@@ -1,6 +1,19 @@
+cat > .gitignore <<'EOF'
+# Dependencies
 node_modules/
-dist/
+
+# Environment variables
 .env
-.env.local
-*.log
-.DS_Store
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+EOF
